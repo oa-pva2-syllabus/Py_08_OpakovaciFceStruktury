@@ -84,3 +84,9 @@ V souboru `game.py` vytvořte hru pro hádání čísel.
 * Program vygeneruje náhodné číslo v zadaném rozsahu.
 * Vy jako uživatel budete hádat hodnotu. Každou odpověď program vyhodnotí a řekne vám, jestli zadaná hodnota je menší nebo větší.
 * Jako bonus pokud uživatel zadá hodnotu `-1`, ukončete hádání a napište uživateli informaci o prohře a jaké bylo hledané číslo.
+
+## Licence
+
+© Adam Fišer. Zadání cvičení je dostupné pod licencí [CC BY-NC-SA 4.0](LICENSE): uveďte autora a odkaz na zdroj, neužívejte komerčně, odvozená díla šiřte pod stejnou licencí.
+
+Startovací kód a testy jsou pod licencí [MIT](LICENSE-CODE). Vlastní řešení zůstává dílem svého autora.
